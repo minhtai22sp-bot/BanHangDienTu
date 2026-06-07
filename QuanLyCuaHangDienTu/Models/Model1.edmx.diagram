@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="7f328e2a8cf04b3eab1e4628b3b94c1a" Name="Diagram1">
+        <EntityTypeShape EntityType="QuanLyCuaHangDienTuModel.BienTheSanPham" Width="1.5" PointX="5.25" PointY="17.5" />
+        <EntityTypeShape EntityType="QuanLyCuaHangDienTuModel.ChiTietDonHang" Width="1.5" PointX="5.25" PointY="4.25" />
+        <EntityTypeShape EntityType="QuanLyCuaHangDienTuModel.DanhGia" Width="1.5" PointX="5.25" PointY="7.375" />
+        <EntityTypeShape EntityType="QuanLyCuaHangDienTuModel.DanhMuc" Width="1.5" PointX="0.75" PointY="7.625" />
+        <EntityTypeShape EntityType="QuanLyCuaHangDienTuModel.DonHang" Width="1.5" PointX="3" PointY="1.125" />
+        <EntityTypeShape EntityType="QuanLyCuaHangDienTuModel.GioHang" Width="1.5" PointX="3" PointY="12.5" />
+        <EntityTypeShape EntityType="QuanLyCuaHangDienTuModel.GioHangChiTiet" Width="1.5" PointX="5.25" PointY="10.375" />
+        <EntityTypeShape EntityType="QuanLyCuaHangDienTuModel.HinhAnhSanPham" Width="1.5" PointX="5.25" PointY="15" />
+        <EntityTypeShape EntityType="QuanLyCuaHangDienTuModel.NguoiDung" Width="1.5" PointX="0.75" PointY="1.125" />
+        <EntityTypeShape EntityType="QuanLyCuaHangDienTuModel.NhatKy" Width="1.5" PointX="7.75" PointY="0.75" />
+        <EntityTypeShape EntityType="QuanLyCuaHangDienTuModel.SanPham" Width="1.5" PointX="3" PointY="5.875" />
+        <EntityTypeShape EntityType="QuanLyCuaHangDienTuModel.sysdiagram" Width="1.5" PointX="7.75" PointY="3.75" />
+        <EntityTypeShape EntityType="QuanLyCuaHangDienTuModel.ThanhToan" Width="1.5" PointX="5.25" PointY="21.125" />
+        <EntityTypeShape EntityType="QuanLyCuaHangDienTuModel.ThongBao" Width="1.5" PointX="7.75" PointY="6.75" />
+        <EntityTypeShape EntityType="QuanLyCuaHangDienTuModel.ThuongHieu" Width="1.5" PointX="0.75" PointY="4.625" />
+        <EntityTypeShape EntityType="QuanLyCuaHangDienTuModel.VanChuyen" Width="1.5" PointX="5.25" PointY="0.75" />
+        <EntityTypeShape EntityType="QuanLyCuaHangDienTuModel.YeuThich" Width="1.5" PointX="9.75" PointY="0.75" />
+        <AssociationConnector Association="QuanLyCuaHangDienTuModel.FK__BienTheSa__MaSan__4AB81AF0" />
+        <AssociationConnector Association="QuanLyCuaHangDienTuModel.FK__ChiTietDo__MaDon__59FA5E80" />
+        <AssociationConnector Association="QuanLyCuaHangDienTuModel.FK__ChiTietDo__MaSan__5AEE82B9" />
+        <AssociationConnector Association="QuanLyCuaHangDienTuModel.FK__DanhGia__MaNguoi__628FA481" />
+        <AssociationConnector Association="QuanLyCuaHangDienTuModel.FK__DanhGia__MaSanPh__619B8048" />
+        <AssociationConnector Association="QuanLyCuaHangDienTuModel.FK__SanPham__MaDanhM__4222D4EF" />
+        <AssociationConnector Association="QuanLyCuaHangDienTuModel.FK__DonHang__MaNguoi__571DF1D5" />
+        <AssociationConnector Association="QuanLyCuaHangDienTuModel.FK__ThanhToan__MaDon__5DCAEF64" />
+        <AssociationConnector Association="QuanLyCuaHangDienTuModel.FK_VanChuyen_DonHang" />
+        <AssociationConnector Association="QuanLyCuaHangDienTuModel.FK__GioHang__MaNguoi__4D94879B" />
+        <AssociationConnector Association="QuanLyCuaHangDienTuModel.FK__GioHangCh__MaGio__5165187F" />
+        <AssociationConnector Association="QuanLyCuaHangDienTuModel.FK__GioHangCh__MaSan__52593CB8" />
+        <AssociationConnector Association="QuanLyCuaHangDienTuModel.FK__HinhAnhSa__MaSan__46E78A0C" />
+        <AssociationConnector Association="QuanLyCuaHangDienTuModel.FK__SanPham__MaThuon__4316F928" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>

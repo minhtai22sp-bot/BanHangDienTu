@@ -1,0 +1,117 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TechFlow - Premium Electronics</title>
+    <link rel="stylesheet" href="assets/css/main.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="~/Content/assets/css/main.css" rel="stylesheet" />
+</head>
+<body>
+    <div class="min-h-screen flex flex-col">
+        <!-- Header -->
+        <header>
+            <div class="container header-content">
+                <div class="flex items-center gap-10" style="display: flex; align-items: center; gap: 2.5rem;">
+                    <a href="/" class="logo">
+                        <i data-lucide="bolt" style="width: 2rem; height: 2rem; fill: currentColor;"></i>
+                        <h2>TechFlow</h2>
+                    </a>
+                    <nav>
+                        <a href="#">Computers</a>
+                        <a href="#">Mobile</a>
+                        <a href="#">Audio</a>
+                        <a href="#">Gaming</a>
+                        <a href="#" class="active">Deals</a>
+                    </nav>
+                </div>
+
+                <div class="header-actions">
+                    <div class="search-bar">
+                        <i data-lucide="search" style="width: 1.25rem; height: 1.25rem; color: #94a3b8;"></i>
+                        <input type="text" placeholder="Search latest tech...">
+                    </div>
+                    <div style="display: flex; gap: 0.5rem;">
+                        <button class="icon-btn">
+                            <i data-lucide="user" style="width: 1.25rem; height: 1.25rem;"></i>
+                        </button>
+                        <button class="icon-btn">
+                            <i data-lucide="shopping-cart" style="width: 1.25rem; height: 1.25rem;"></i>
+                            <span class="badge">3</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <main class="container" style="padding-top: 2rem; padding-bottom: 2rem; flex: 1;">
+         @RenderBody()
+        </main>
+
+        <!-- Footer -->
+        <footer>
+            <div class="container footer-grid">
+                <div class="footer-brand">
+                    <div style="display: flex; align-items: center; gap: 0.5rem; color: #ec5b13;">
+                        <i data-lucide="bolt" style="width: 1.5rem; height: 1.5rem; fill: currentColor;"></i>
+                        <h2 style="color: #0f172a; font-size: 1.125rem; font-weight: 900;">TechFlow</h2>
+                    </div>
+                    <p>Premium tech destination for innovators and creators. Fast shipping, guaranteed quality.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i data-lucide="globe" style="width: 1.25rem; height: 1.25rem;"></i></a>
+                        <a href="#" class="social-link"><i data-lucide="share-2" style="width: 1.25rem; height: 1.25rem;"></i></a>
+                        <a href="#" class="social-link"><i data-lucide="mail" style="width: 1.25rem; height: 1.25rem;"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Shop</h4>
+                    <ul>
+                        <li><a href="#">Featured Deals</a></li>
+                        <li><a href="#">Latest Releases</a></li>
+                        <li><a href="#">Gift Cards</a></li>
+                        <li><a href="#">Renewed Tech</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Order Tracking</a></li>
+                        <li><a href="#">Returns & Refunds</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Connect</h4>
+                    <ul>
+                        <li><a href="#">Instagram</a></li>
+                        <li><a href="#">Twitter (X)</a></li>
+                        <li><a href="#">Youtube</a></li>
+                        <li><a href="#">LinkedIn</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="container footer-bottom">
+                <p class="copyright">© 2024 TechFlow Store. All rights reserved.</p>
+                <div class="payment-icons">
+                    <i data-lucide="credit-card" style="width: 1.5rem; height: 1.5rem;"></i>
+                    <i data-lucide="wallet" style="width: 1.5rem; height: 1.5rem;"></i>
+                    <div class="visa-badge">VISA</div>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script>
+      // Initialize Lucide icons
+      lucide.createIcons();
+    </script>
+</body>
+</html>
+

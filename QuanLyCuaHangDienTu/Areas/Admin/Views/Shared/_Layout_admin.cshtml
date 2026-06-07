@@ -1,0 +1,96 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NexusAdmin Dashboard - Static</title>
+   
+    <link href="~/Content/assets/css/Admin.css" rel="stylesheet" />
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <!-- Material Symbols for Icons -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@400&display=swap">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Side Navigation -->
+        <aside class="sidebar">
+            <div class="logo-section">
+                <div class="logo-icon">
+                    <span class="material-symbols-outlined">grid_view</span>
+                </div>
+                <h1 class="logo-text">NexusAdmin</h1>
+            </div>
+
+            <nav class="nav-menu">
+                <a href="#" class="nav-item active">
+                    <span class="material-symbols-outlined">dashboard</span>
+                    Dashboard
+                </a>
+                <a href="#" class="nav-item">
+                    <span class="material-symbols-outlined">shopping_cart</span>
+                    Orders
+                </a>
+                <a href="#" class="nav-item">
+                    <span class="material-symbols-outlined">trending_up</span>
+                    Sales
+                </a>
+                <a href="#" class="nav-item">
+                    <span class="material-symbols-outlined">group</span>
+                    Users
+                </a>
+                <a href="#" class="nav-item">
+                    <span class="material-symbols-outlined">inventory_2</span>
+                    Products
+                </a>
+                <a href="#" class="nav-item">
+                    <span class="material-symbols-outlined">bar_chart</span>
+                    Reports
+                </a>
+            </nav>
+
+            <div class="sidebar-footer">
+                <a href="#" class="nav-item">
+                    <span class="material-symbols-outlined">settings</span>
+                    Settings
+                </a>
+                <div class="user-card">
+                    <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&q=80&w=100" alt="Avatar" class="user-avatar">
+                    <div class="user-info">
+                        <p>Alex Rivera</p>
+                        <span>Administrator</span>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Header -->
+            <header class="header">
+                <div class="search-box">
+                    <span class="material-symbols-outlined search-icon">search</span>
+                    <input type="text" placeholder="Search analytics...">
+                </div>
+
+                <div class="header-actions">
+                    <button class="icon-btn">
+                        <span class="material-symbols-outlined">notifications</span>
+                        <span class="badge"></span>
+                    </button>
+                    <button class="icon-btn">
+                        <span class="material-symbols-outlined">dark_mode</span>
+                    </button>
+                    <button class="btn-primary">
+                        <span class="material-symbols-outlined">add</span>
+                        New Report
+                    </button>
+                </div>
+            </header>
+
+       @RenderBody()
+        </main>
+    </div>
+</body>
+</html>
+
